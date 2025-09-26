@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Assistência - Mercado Livre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.22.8/mercadolibre/logo__small@2x.png"
+                        alt="Mercado Livre">
+                    <span class="logo-text">Central de Ajuda</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#">Minha conta</a>
+                    <a href="#">Minhas compras</a>
+                    <a href="#">Favoritos</a>
+                    <a href="#">Carrinho</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <aside class="help-sidebar">
+                <h3>Central de Ajuda</h3>
+                <ul class="help-links">
+                    <li><a href="#"><i class="fas fa-shopping-cart"></i> Minhas compras</a></li>
+                    <li><a href="#"><i class="fas fa-credit-card"></i> Pagamentos</a></li>
+                    <li><a href="#"><i class="fas fa-truck"></i> Envios e entregas</a></li>
+                    <li><a href="#"><i class="fas fa-undo"></i> Trocas e devoluções</a></li>
+                    <li><a href="#"><i class="fas fa-store"></i> Vender no Mercado Livre</a></li>
+                    <li><a href="#"><i class="fas fa-shield-alt"></i> Segurança</a></li>
+                    <li><a href="#"><i class="fas fa-mobile-alt"></i> App Mercado Livre</a></li>
+                    <li><a href="#"><i class="fas fa-user"></i> Minha conta</a></li>
+                </ul>
+
+                <h3 style="margin-top: 20px;">Contato</h3>
+                <ul class="help-links">
+                    <li><a href="#"><i class="fas fa-phone"></i> Telefone</a></li>
+                    <li><a href="#"><i class="fas fa-comments"></i> Chat</a></li>
+                    <li><a href="#"><i class="fas fa-envelope"></i> E-mail</a></li>
+                    <li><a href="#"><i class="fas fa-question-circle"></i> Perguntas frequentes</a></li>
+                </ul>
+            </aside>
+
+            <div class="chat-container">
+                <div class="chat-header">
+                    <i class="fas fa-headset"></i>
+                    <h2>Atendimento ao Cliente</h2>
+                </div>
+
+                <div id="conversation-display" class="conversation-display">
+                    <!-- Mensagens serão inseridas aqui via JavaScript -->
+                </div>
+
+                <div id="choices-area" class="choices-area">
+                    <!-- Botões de escolha serão inseridos aqui via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-options">
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h4>Telefone</h4>
+                <p>Atendimento 24h</p>
+                <button class="contact-button">Ligar agora</button>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-comments"></i>
+                <h4>Chat Online</h4>
+                <p>Atendimento rápido</p>
+                <button class="contact-button">Iniciar chat</button>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h4>E-mail</h4>
+                <p>Resposta em até 24h</p>
+                <button class="contact-button">Enviar e-mail</button>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-question-circle"></i>
+                <h4>Perguntas Frequentes</h4>
+                <p>Encontre respostas rápidas</p>
+                <button class="contact-button">Ver FAQ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Mercado Livre &copy; 1999-2023 - Todos os direitos reservados</p>
+            <p>Av. das Nações Unidas, 3.000 - Bonfim, Osasco/SP - CEP 06233-903</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
